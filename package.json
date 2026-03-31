@@ -33,7 +33,7 @@
     "@chakra-ui/react": "^2.4.6",
     "@chakra-ui/theme-tools": "^2.0.16",
     "@coinbase/wallet-sdk": "^3.6.3",
-    "@emotion/react": "^11.10.5",
+    "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.10.5",
     "@react-icons/all-files": "^4.1.0",
     "@solana/web3.js": "^1.73.0",
